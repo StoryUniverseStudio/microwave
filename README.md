@@ -118,4 +118,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.1:** uses the newest parts, whose flat faces now look flat at Background. Hero and Standard are the same as before
 - **1.0.0:** first version
