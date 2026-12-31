@@ -1,0 +1,342 @@
+{
+  "recipe": 1,
+  "name": "Microwave",
+  "size": 0.12,
+  "controls": [
+    {"name": "Width", "as": "W", "default": 0.44, "min": 0.4, "max": 0.6, "unit": "m"},
+    {"name": "Depth", "as": "D", "default": 0.33, "min": 0.3, "max": 0.5, "unit": "m", "about": "With the door"},
+    {"name": "Height", "as": "H", "default": 0.258, "min": 0.24, "max": 0.36, "unit": "m", "about": "With the feet"},
+    {"name": "Door open", "as": "Q", "default": 0.0, "min": 0, "max": 1.919862, "unit": "rad", "motion": true},
+    {"name": "Plate turned", "as": "R", "default": 0.0, "min": -62.831853, "max": 62.831853, "unit": "rad", "motion": true},
+    {
+      "name": "Light",
+      "as": "L",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "on_off": true,
+      "about": "Inside. It is on when the door is open or food is cooking"
+    },
+    {"name": "Left number", "as": "I", "default": 12, "min": 0, "max": 99, "about": "Hours, or minutes left to cook"},
+    {"name": "Right number", "as": "J", "default": 0, "min": 0, "max": 59},
+    {"name": "Display on", "as": "O", "default": 1, "min": 0, "max": 1, "on_off": true},
+    {
+      "name": "Digit colour",
+      "as": "C",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "choices": [{"value": 0, "name": "Green"}, {"value": 1, "name": "Blue"}, {"value": 2, "name": "Red"}]
+    },
+    {
+      "name": "Colour",
+      "as": "F",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "choices": [{"value": 0, "name": "White"}, {"value": 1, "name": "Black"}, {"value": 2, "name": "Silver"}]
+    },
+    {"name": "Dirty glass", "as": "G", "default": 0, "min": 0, "max": 1, "on_off": true},
+    {"name": "Wear", "as": "A", "default": 0.2, "min": 0, "max": 1, "unit": "share"},
+    {
+      "name": "Power cord",
+      "as": "E",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "choices": [{"value": 0, "name": "None"}, {"value": 1, "name": "On the floor"}, {"value": 2, "name": "To a socket"}]
+    },
+    {
+      "name": "Above the floor",
+      "as": "B",
+      "default": 0.0,
+      "min": 0,
+      "max": 1.6,
+      "unit": "m",
+      "about": "How high the microwave stands, so the cord can reach down"
+    },
+    {"name": "Cord reach", "as": "M", "default": 0.5, "min": 0.25, "max": 1.5, "unit": "m"},
+    {"name": "Wall", "as": "V", "default": 0.09, "min": 0.07, "max": 0.6, "unit": "m", "about": "From the back to the wall"},
+    {"name": "Socket height", "as": "U", "default": 0.35, "min": 0.2, "max": 1.2, "unit": "m", "about": "From the floor"}
+  ],
+  "worked_out": {"YF": "=0.03-D/2", "TX": "=-0.0545", "TY": "=0.004", "TD": "=min(0.45, min(W-0.145, D-0.052)-0.022)"},
+  "uses": {
+    "digit-display": "github:StoryUniverseStudio/digit-display",
+    "led-display": "github:StoryUniverseStudio/led-display",
+    "light-cover": "github:StoryUniverseStudio/light-cover",
+    "metal-fastener": "github:StoryUniverseStudio/metal-fastener",
+    "microwave-body": "github:StoryUniverseStudio/microwave-body",
+    "microwave-keypad": "github:StoryUniverseStudio/microwave-keypad",
+    "microwave-turntable": "github:StoryUniverseStudio/microwave-turntable",
+    "perforated-metal": "github:StoryUniverseStudio/perforated-metal",
+    "plastic": "github:StoryUniverseStudio/plastic",
+    "powder-coat": "github:StoryUniverseStudio/powder-coat",
+    "power-cord": "github:StoryUniverseStudio/power-cord",
+    "window-glass": "github:StoryUniverseStudio/window-glass",
+    "zinc-plated-steel": "github:StoryUniverseStudio/zinc-plated-steel"
+  },
+  "parts": {
+    "Microwave body": "microwave-body/Microwave body",
+    "Microwave keypad": "microwave-keypad/Microwave keypad",
+    "Microwave turntable": "microwave-turntable/Microwave turntable",
+    "Digit display": "digit-display/Digit display",
+    "Metal fastener": "metal-fastener/Metal fastener",
+    "Power cord": "power-cord/Power cord"
+  },
+  "materials": {
+    "White plastic": "plastic/Plastic",
+    "Black plastic": "plastic/Plastic",
+    "Silver plastic": "plastic/Plastic",
+    "Grey plastic": "plastic/Plastic",
+    "Black textured plastic": "plastic/Plastic",
+    "Black soft plastic": "plastic/Plastic",
+    "White powder coat": "powder-coat/Powder coat",
+    "Black powder coat": "powder-coat/Powder coat",
+    "Silver powder coat": "powder-coat/Powder coat",
+    "Beige powder coat": "powder-coat/Powder coat",
+    "Zinc-plated steel": "zinc-plated-steel/Zinc-plated steel",
+    "Clear window glass": "window-glass/Window glass",
+    "Dirty window glass": "window-glass/Window glass",
+    "Lit warm bulb": "light-cover/Light cover",
+    "Unlit warm bulb": "light-cover/Light cover",
+    "Black perforated metal": "perforated-metal/Perforated metal",
+    "Display window": "led-display/LED display",
+    "Green digits": "led-display/LED display",
+    "Blue digits": "led-display/LED display",
+    "Red digits": "led-display/LED display",
+    "Unlit digits": "led-display/LED display"
+  },
+  "places": [
+    {"name": "hinge", "at": ["=-W/2", "=YF", 0], "turn": [0, 0, "=-Q"]},
+    {"name": "ring spindle", "at": ["=TX", "=TY", 0.03], "turn": [0, 0, "=R/2"]},
+    {"name": "spindle", "at": ["=TX", "=TY", 0.044], "turn": [0, 0, "=R"]}
+  ],
+  "pieces": [
+    {
+      "name": "cabinet",
+      "part": "Microwave body",
+      "settings": {"Width": "=W", "Depth": "=D", "Height": "=H", "Panel width": 0.105, "Door thickness": 0.03, "Edge wear": "=A"},
+      "materials": {
+        "Case": {"choose": "=F", "from": ["White powder coat", "Black powder coat", "Silver powder coat"]},
+        "Front": {"choose": "=F", "from": ["White plastic", "Black plastic", "Silver plastic"]},
+        "Inside": "White powder coat",
+        "Trim": "Black plastic",
+        "Back": "Zinc-plated steel",
+        "Fittings": "White plastic",
+        "Wave cover": "Beige powder coat",
+        "Lamp": {"choose": "=L", "from": ["Unlit warm bulb", "Lit warm bulb"]},
+        "Glass": {"choose": "=G", "from": ["Clear window glass", "Dirty window glass"]},
+        "Mesh": "Black perforated metal"
+      }
+    },
+    {
+      "name": "door",
+      "on": "hinge",
+      "part": "Microwave body",
+      "open": true,
+      "settings": {"Part": "Door", "Width": "=W", "Depth": "=D", "Height": "=H", "Panel width": 0.105, "Door thickness": 0.03, "Edge wear": "=A", "Seed": 2},
+      "materials": {
+        "Case": {"choose": "=F", "from": ["White powder coat", "Black powder coat", "Silver powder coat"]},
+        "Front": {"choose": "=F", "from": ["White plastic", "Black plastic", "Silver plastic"]},
+        "Inside": "White powder coat",
+        "Trim": "Black plastic",
+        "Back": "Zinc-plated steel",
+        "Fittings": "White plastic",
+        "Wave cover": "Beige powder coat",
+        "Lamp": {"choose": "=L", "from": ["Unlit warm bulb", "Lit warm bulb"]},
+        "Glass": {"choose": "=G", "from": ["Clear window glass", "Dirty window glass"]},
+        "Mesh": "Black perforated metal"
+      }
+    },
+    {
+      "name": "case",
+      "part": "Microwave body",
+      "settings": {"Part": "Case", "Width": "=W", "Depth": "=D", "Height": "=H", "Panel width": 0.105, "Door thickness": 0.03, "Edge wear": "=A", "Seed": 3},
+      "materials": {
+        "Case": {"choose": "=F", "from": ["White powder coat", "Black powder coat", "Silver powder coat"]},
+        "Front": {"choose": "=F", "from": ["White plastic", "Black plastic", "Silver plastic"]},
+        "Inside": "White powder coat",
+        "Trim": "Black plastic",
+        "Back": "Zinc-plated steel",
+        "Fittings": "White plastic",
+        "Wave cover": "Beige powder coat",
+        "Lamp": {"choose": "=L", "from": ["Unlit warm bulb", "Lit warm bulb"]},
+        "Glass": {"choose": "=G", "from": ["Clear window glass", "Dirty window glass"]},
+        "Mesh": "Black perforated metal"
+      }
+    },
+    {
+      "name": "keypad",
+      "at": ["=W/2-0.0525", "=YF", 0.014],
+      "part": "Microwave keypad",
+      "open": true,
+      "settings": {"Width": 0.1038, "Height": "=H-0.0143", "Depth": 0.03, "Seed": 4, "Edge wear": "=A"},
+      "materials": {
+        "Panel": {"choose": "=F", "from": ["White plastic", "Black plastic", "Silver plastic"]},
+        "Keys": {"choose": "=F", "from": ["Grey plastic", "Black textured plastic", "Grey plastic"]},
+        "Open button": {"choose": "=F", "from": ["White plastic", "Black plastic", "Silver plastic"]},
+        "Window": "Display window",
+        "Print": {"choose": "=F", "from": ["Black plastic", "White plastic", "Black plastic"]},
+        "Trim": "Black plastic"
+      }
+    },
+    {
+      "name": "digits",
+      "at": ["=W/2-0.0525", "=-D/2-0.00076", "=H-0.0283"],
+      "part": "Digit display",
+      "settings": {"Left number": "=I", "Right number": "=J", "On": "=O", "Digit height": 0.0145},
+      "materials": {"Digits": {"choose": "=C", "from": ["Green digits", "Blue digits", "Red digits"]}, "Unlit": "Unlit digits"},
+      "open": true
+    },
+    {
+      "name": "turntable ring",
+      "on": "ring spindle",
+      "part": "Microwave turntable",
+      "settings": {"Part": "Ring", "Diameter": "=TD", "Edge wear": "=A"},
+      "materials": {"Glass": {"choose": "=G", "from": ["Clear window glass", "Dirty window glass"]}, "Ring": "White plastic"}
+    },
+    {
+      "name": "turntable plate",
+      "on": "spindle",
+      "part": "Microwave turntable",
+      "settings": {"Diameter": "=TD", "Edge wear": 0},
+      "materials": {"Glass": {"choose": "=G", "from": ["Clear window glass", "Dirty window glass"]}, "Ring": "White plastic"}
+    },
+    {
+      "name": "back screw 1",
+      "at": ["=-1*(W/2-0.012)", "=D/2", "=0.024"],
+      "x": [1, 0, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {
+        "Length": 0.01,
+        "Shaft width": 0.0035,
+        "Shaft shape": "Round",
+        "Taper": 0,
+        "End 1": "Domed",
+        "Size 1": 0.0075,
+        "Height 1": 0.0022,
+        "End 2": "Point",
+        "Seed": 5,
+        "Unevenness": 0,
+        "Hammer marks": 0,
+        "Pitting": 0,
+        "Edge wear": "=A"
+      },
+      "materials": {"Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "back screw 2",
+      "at": ["=1*(W/2-0.012)", "=D/2", "=0.024"],
+      "x": [1, 0, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {
+        "Length": 0.01,
+        "Shaft width": 0.0035,
+        "Shaft shape": "Round",
+        "Taper": 0,
+        "End 1": "Domed",
+        "Size 1": 0.0075,
+        "Height 1": 0.0022,
+        "End 2": "Point",
+        "Seed": 6,
+        "Unevenness": 0,
+        "Hammer marks": 0,
+        "Pitting": 0,
+        "Edge wear": "=A"
+      },
+      "materials": {"Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "back screw 3",
+      "at": ["=-1*(W/2-0.012)", "=D/2", "=H-0.012"],
+      "x": [1, 0, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {
+        "Length": 0.01,
+        "Shaft width": 0.0035,
+        "Shaft shape": "Round",
+        "Taper": 0,
+        "End 1": "Domed",
+        "Size 1": 0.0075,
+        "Height 1": 0.0022,
+        "End 2": "Point",
+        "Seed": 7,
+        "Unevenness": 0,
+        "Hammer marks": 0,
+        "Pitting": 0,
+        "Edge wear": "=A"
+      },
+      "materials": {"Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "back screw 4",
+      "at": ["=1*(W/2-0.012)", "=D/2", "=H-0.012"],
+      "x": [1, 0, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {
+        "Length": 0.01,
+        "Shaft width": 0.0035,
+        "Shaft shape": "Round",
+        "Taper": 0,
+        "End 1": "Domed",
+        "Size 1": 0.0075,
+        "Height 1": 0.0022,
+        "End 2": "Point",
+        "Seed": 8,
+        "Unevenness": 0,
+        "Hammer marks": 0,
+        "Pitting": 0,
+        "Edge wear": "=A"
+      },
+      "materials": {"Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "cord collar",
+      "at": ["=W/2-0.05", "=D/2+0.0002", 0.05],
+      "x": [1, 0, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {
+        "Length": 0.01,
+        "Shaft shape": "Round",
+        "Taper": 0,
+        "End 1": "Flat",
+        "Size 1": 0.013,
+        "Height 1": 0.012,
+        "End 2": "None",
+        "Seed": 9,
+        "Unevenness": 0,
+        "Hammer marks": 0,
+        "Pitting": 0,
+        "Edge wear": "=A"
+      },
+      "materials": {"Metal": "Black textured plastic"},
+      "show": "=0 if E<1 else 1"
+    },
+    {
+      "name": "power cord on the floor",
+      "at": ["=W/2-0.05", "=D/2+0.008", 0.05],
+      "part": "Power cord",
+      "settings": {"Route": "Floor", "Drop": "=B+0.05", "Reach": "=M", "Wall": "=V-0.008", "Socket height": "=U", "Seed": 10, "Edge wear": "=A"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=1 if abs(E-1)<0.5 else 0"
+    },
+    {
+      "name": "power cord to a socket",
+      "at": ["=W/2-0.05", "=D/2+0.008", 0.05],
+      "part": "Power cord",
+      "settings": {"Route": "Socket", "Drop": "=B+0.05", "Reach": "=M", "Wall": "=V-0.008", "Socket height": "=U", "Seed": 10, "Edge wear": "=A"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=1 if abs(E-2)<0.5 else 0"
+    }
+  ],
+  "ready_made": [
+    {"name": "Microwave"},
+    {"name": "Microwave black", "settings": {"Colour": 1, "Digit colour": 1}},
+    {"name": "Microwave large", "settings": {"Width": 0.52, "Depth": 0.42, "Height": 0.31, "Colour": 2, "Digit colour": 0}}
+  ]
+}
